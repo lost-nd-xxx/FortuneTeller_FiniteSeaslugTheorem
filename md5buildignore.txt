@@ -25,3 +25,7 @@ XtraStuf.mac/
 *.log
 /.github/
 ghost/master/yaya_variable.cfg
+developer_options.txt
+.claude/
+ghost/master/profile/
+shell/master/profile/
